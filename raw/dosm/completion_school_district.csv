@@ -1,0 +1,181 @@
+state,district,stage,date,completion
+Pahang,All Districts,primary,2021-01-01,97.4
+Pahang,All Districts,primary,2022-01-01,97.3
+Pahang,All Districts,primary,2023-01-01,97.9
+Pahang,All Districts,primary,2024-01-01,97.8
+Pahang,All Districts,primary,2025-01-01,96.2
+Pahang,All Districts,secondary_lower,2021-01-01,99.2
+Pahang,All Districts,secondary_lower,2022-01-01,99.3
+Pahang,All Districts,secondary_lower,2023-01-01,97.0
+Pahang,All Districts,secondary_lower,2024-01-01,96.1
+Pahang,All Districts,secondary_lower,2025-01-01,97.6
+Pahang,All Districts,secondary_upper,2021-01-01,99.5
+Pahang,All Districts,secondary_upper,2022-01-01,98.2
+Pahang,All Districts,secondary_upper,2023-01-01,95.4
+Pahang,All Districts,secondary_upper,2024-01-01,97.0
+Pahang,All Districts,secondary_upper,2025-01-01,97.5
+Pahang,Bentong,primary,2021-01-01,96.4
+Pahang,Bentong,primary,2022-01-01,93.4
+Pahang,Bentong,primary,2023-01-01,93.5
+Pahang,Bentong,primary,2024-01-01,94.2
+Pahang,Bentong,primary,2025-01-01,90.0
+Pahang,Bentong,secondary_lower,2021-01-01,99.6
+Pahang,Bentong,secondary_lower,2022-01-01,98.0
+Pahang,Bentong,secondary_lower,2023-01-01,97.4
+Pahang,Bentong,secondary_lower,2024-01-01,96.8
+Pahang,Bentong,secondary_lower,2025-01-01,97.2
+Pahang,Bentong,secondary_upper,2021-01-01,98.9
+Pahang,Bentong,secondary_upper,2022-01-01,97.3
+Pahang,Bentong,secondary_upper,2023-01-01,95.8
+Pahang,Bentong,secondary_upper,2024-01-01,96.0
+Pahang,Bentong,secondary_upper,2025-01-01,96.5
+Pahang,Bera,primary,2021-01-01,98.3
+Pahang,Bera,primary,2022-01-01,100.1
+Pahang,Bera,primary,2023-01-01,99.9
+Pahang,Bera,primary,2024-01-01,102.2
+Pahang,Bera,primary,2025-01-01,100.3
+Pahang,Bera,secondary_lower,2021-01-01,99.2
+Pahang,Bera,secondary_lower,2022-01-01,100.4
+Pahang,Bera,secondary_lower,2023-01-01,88.6
+Pahang,Bera,secondary_lower,2024-01-01,100.1
+Pahang,Bera,secondary_lower,2025-01-01,100.6
+Pahang,Bera,secondary_upper,2021-01-01,100.9
+Pahang,Bera,secondary_upper,2022-01-01,99.7
+Pahang,Bera,secondary_upper,2023-01-01,98.7
+Pahang,Bera,secondary_upper,2024-01-01,98.5
+Pahang,Bera,secondary_upper,2025-01-01,99.4
+Pahang,Cameron Highlands,primary,2021-01-01,99.2
+Pahang,Cameron Highlands,primary,2022-01-01,86.1
+Pahang,Cameron Highlands,primary,2023-01-01,97.0
+Pahang,Cameron Highlands,primary,2024-01-01,93.9
+Pahang,Cameron Highlands,primary,2025-01-01,91.0
+Pahang,Cameron Highlands,secondary_lower,2021-01-01,97.5
+Pahang,Cameron Highlands,secondary_lower,2022-01-01,98.1
+Pahang,Cameron Highlands,secondary_lower,2023-01-01,97.0
+Pahang,Cameron Highlands,secondary_lower,2024-01-01,85.7
+Pahang,Cameron Highlands,secondary_lower,2025-01-01,91.2
+Pahang,Cameron Highlands,secondary_upper,2021-01-01,96.5
+Pahang,Cameron Highlands,secondary_upper,2022-01-01,96.8
+Pahang,Cameron Highlands,secondary_upper,2023-01-01,87.6
+Pahang,Cameron Highlands,secondary_upper,2024-01-01,92.5
+Pahang,Cameron Highlands,secondary_upper,2025-01-01,90.3
+Pahang,Jerantut,primary,2021-01-01,95.3
+Pahang,Jerantut,primary,2022-01-01,96.5
+Pahang,Jerantut,primary,2023-01-01,96.1
+Pahang,Jerantut,primary,2024-01-01,98.6
+Pahang,Jerantut,primary,2025-01-01,94.1
+Pahang,Jerantut,secondary_lower,2021-01-01,99.4
+Pahang,Jerantut,secondary_lower,2022-01-01,98.0
+Pahang,Jerantut,secondary_lower,2023-01-01,98.4
+Pahang,Jerantut,secondary_lower,2024-01-01,96.2
+Pahang,Jerantut,secondary_lower,2025-01-01,95.5
+Pahang,Jerantut,secondary_upper,2021-01-01,99.7
+Pahang,Jerantut,secondary_upper,2022-01-01,99.9
+Pahang,Jerantut,secondary_upper,2023-01-01,97.1
+Pahang,Jerantut,secondary_upper,2024-01-01,97.1
+Pahang,Jerantut,secondary_upper,2025-01-01,98.1
+Pahang,Kuantan,primary,2021-01-01,97.8
+Pahang,Kuantan,primary,2022-01-01,98.6
+Pahang,Kuantan,primary,2023-01-01,99.7
+Pahang,Kuantan,primary,2024-01-01,99.5
+Pahang,Kuantan,primary,2025-01-01,98.7
+Pahang,Kuantan,secondary_lower,2021-01-01,100.6
+Pahang,Kuantan,secondary_lower,2022-01-01,99.3
+Pahang,Kuantan,secondary_lower,2023-01-01,98.0
+Pahang,Kuantan,secondary_lower,2024-01-01,96.9
+Pahang,Kuantan,secondary_lower,2025-01-01,99.8
+Pahang,Kuantan,secondary_upper,2021-01-01,99.7
+Pahang,Kuantan,secondary_upper,2022-01-01,98.2
+Pahang,Kuantan,secondary_upper,2023-01-01,97.6
+Pahang,Kuantan,secondary_upper,2024-01-01,97.4
+Pahang,Kuantan,secondary_upper,2025-01-01,98.5
+Pahang,Lipis,primary,2021-01-01,97.9
+Pahang,Lipis,primary,2022-01-01,100.3
+Pahang,Lipis,primary,2023-01-01,98.3
+Pahang,Lipis,primary,2024-01-01,100.7
+Pahang,Lipis,primary,2025-01-01,95.9
+Pahang,Lipis,secondary_lower,2021-01-01,98.4
+Pahang,Lipis,secondary_lower,2022-01-01,94.2
+Pahang,Lipis,secondary_lower,2023-01-01,94.7
+Pahang,Lipis,secondary_lower,2024-01-01,96.5
+Pahang,Lipis,secondary_lower,2025-01-01,91.3
+Pahang,Lipis,secondary_upper,2021-01-01,100.0
+Pahang,Lipis,secondary_upper,2022-01-01,95.5
+Pahang,Lipis,secondary_upper,2023-01-01,89.8
+Pahang,Lipis,secondary_upper,2024-01-01,93.5
+Pahang,Lipis,secondary_upper,2025-01-01,93.0
+Pahang,Maran,primary,2021-01-01,97.8
+Pahang,Maran,primary,2022-01-01,99.6
+Pahang,Maran,primary,2023-01-01,99.2
+Pahang,Maran,primary,2024-01-01,95.9
+Pahang,Maran,primary,2025-01-01,93.1
+Pahang,Maran,secondary_lower,2021-01-01,101.3
+Pahang,Maran,secondary_lower,2022-01-01,102.9
+Pahang,Maran,secondary_lower,2023-01-01,97.4
+Pahang,Maran,secondary_lower,2024-01-01,97.9
+Pahang,Maran,secondary_lower,2025-01-01,98.6
+Pahang,Maran,secondary_upper,2021-01-01,100.3
+Pahang,Maran,secondary_upper,2022-01-01,98.7
+Pahang,Maran,secondary_upper,2023-01-01,97.1
+Pahang,Maran,secondary_upper,2024-01-01,99.1
+Pahang,Maran,secondary_upper,2025-01-01,98.9
+Pahang,Pekan,primary,2021-01-01,93.4
+Pahang,Pekan,primary,2022-01-01,91.9
+Pahang,Pekan,primary,2023-01-01,93.4
+Pahang,Pekan,primary,2024-01-01,93.9
+Pahang,Pekan,primary,2025-01-01,97.2
+Pahang,Pekan,secondary_lower,2021-01-01,94.4
+Pahang,Pekan,secondary_lower,2022-01-01,98.4
+Pahang,Pekan,secondary_lower,2023-01-01,99.1
+Pahang,Pekan,secondary_lower,2024-01-01,93.1
+Pahang,Pekan,secondary_lower,2025-01-01,95.1
+Pahang,Pekan,secondary_upper,2021-01-01,99.7
+Pahang,Pekan,secondary_upper,2022-01-01,99.5
+Pahang,Pekan,secondary_upper,2023-01-01,95.6
+Pahang,Pekan,secondary_upper,2024-01-01,97.7
+Pahang,Pekan,secondary_upper,2025-01-01,96.2
+Pahang,Raub,primary,2021-01-01,95.7
+Pahang,Raub,primary,2022-01-01,101.7
+Pahang,Raub,primary,2023-01-01,98.8
+Pahang,Raub,primary,2024-01-01,96.6
+Pahang,Raub,primary,2025-01-01,91.9
+Pahang,Raub,secondary_lower,2021-01-01,99.6
+Pahang,Raub,secondary_lower,2022-01-01,103.0
+Pahang,Raub,secondary_lower,2023-01-01,97.9
+Pahang,Raub,secondary_lower,2024-01-01,96.3
+Pahang,Raub,secondary_lower,2025-01-01,99.8
+Pahang,Raub,secondary_upper,2021-01-01,99.4
+Pahang,Raub,secondary_upper,2022-01-01,99.6
+Pahang,Raub,secondary_upper,2023-01-01,91.9
+Pahang,Raub,secondary_upper,2024-01-01,94.8
+Pahang,Raub,secondary_upper,2025-01-01,98.2
+Pahang,Rompin,primary,2021-01-01,99.1
+Pahang,Rompin,primary,2022-01-01,98.7
+Pahang,Rompin,primary,2023-01-01,95.8
+Pahang,Rompin,primary,2024-01-01,94.1
+Pahang,Rompin,primary,2025-01-01,93.5
+Pahang,Rompin,secondary_lower,2021-01-01,96.2
+Pahang,Rompin,secondary_lower,2022-01-01,96.7
+Pahang,Rompin,secondary_lower,2023-01-01,91.0
+Pahang,Rompin,secondary_lower,2024-01-01,93.1
+Pahang,Rompin,secondary_lower,2025-01-01,94.6
+Pahang,Rompin,secondary_upper,2021-01-01,98.3
+Pahang,Rompin,secondary_upper,2022-01-01,95.5
+Pahang,Rompin,secondary_upper,2023-01-01,90.7
+Pahang,Rompin,secondary_upper,2024-01-01,95.7
+Pahang,Rompin,secondary_upper,2025-01-01,96.1
+Pahang,Temerloh,primary,2021-01-01,99.7
+Pahang,Temerloh,primary,2022-01-01,95.8
+Pahang,Temerloh,primary,2023-01-01,99.1
+Pahang,Temerloh,primary,2024-01-01,98.8
+Pahang,Temerloh,primary,2025-01-01,97.6
+Pahang,Temerloh,secondary_lower,2021-01-01,99.9
+Pahang,Temerloh,secondary_lower,2022-01-01,101.2
+Pahang,Temerloh,secondary_lower,2023-01-01,98.2
+Pahang,Temerloh,secondary_lower,2024-01-01,96.5
+Pahang,Temerloh,secondary_lower,2025-01-01,98.1
+Pahang,Temerloh,secondary_upper,2021-01-01,99.0
+Pahang,Temerloh,secondary_upper,2022-01-01,98.6
+Pahang,Temerloh,secondary_upper,2023-01-01,94.8
+Pahang,Temerloh,secondary_upper,2024-01-01,97.7
+Pahang,Temerloh,secondary_upper,2025-01-01,97.6

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pahang-personas"
+version = "0.1.0"
+description = "Dialect-aware synthetic personas for Pahang, Malaysia, grounded in official DOSM statistics and source-linked Pahang Malay terms."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Adeeb" }]
+keywords = ["pahang", "malaysia", "personas", "synthetic-data", "dialect", "llm", "dataset"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.scripts]
+pahang-personas = "pahang_personas.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Adeeb5/pahang-personas"
+Source = "https://github.com/Adeeb5/pahang-personas"
+Issues = "https://github.com/Adeeb5/pahang-personas/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

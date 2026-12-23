@@ -1,0 +1,29 @@
+Data license: Creative Commons Attribution-ShareAlike 4.0 International
+(CC-BY-SA-4.0)
+
+Scope: the dataset files in data/ (pahang_personas.jsonl,
+pahang_personas.csv, pahang_personas_sample.jsonl, schema.json, sources.json,
+assumptions.json) and any derived dataset or exported training file built from
+them.
+
+License text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+The dataset combines:
+- official DOSM / OpenDOSM statistics and the data.gov.my postcode dictionary,
+  available under CC BY 4.0;
+- source-linked Pahang Malay term extracts from pahang-dialect v0.2.0
+  (https://github.com/Adeeb5/pahang-dialect/releases/tag/v0.2.0), available
+  under CC-BY-SA-4.0 and derived from English Wikipedia "Pahang Malay"
+  (revision 1391393208, 2026-12-14T01:38:58Z) and Malay Wikipedia
+  "Bahasa Melayu Pahang" (revision 6818820, 2026-04-06T17:28:05Z).
+
+Because the combined dataset embeds CC-BY-SA-4.0 material, it is released as a
+whole under CC-BY-SA-4.0. The upstream DOSM components remain available under
+CC BY 4.0 directly from DOSM / OpenDOSM and data.gov.my. See ATTRIBUTION.md for
+details and citations.
+
+All rows in the dataset are synthetic and template-generated. The dataset does
+not describe real people.
+
+Software in this repository is licensed under the MIT License (see LICENSE).
+The CC-BY-SA-4.0 terms apply to the data, not to the software code.

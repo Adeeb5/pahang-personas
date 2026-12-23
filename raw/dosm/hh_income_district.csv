@@ -1,0 +1,34 @@
+state,district,date,income_mean,income_median
+Pahang,Bentong,2019-01-01,5300,4220
+Pahang,Bentong,2022-01-01,5563,4691
+Pahang,Bentong,2024-01-01,6278,5015
+Pahang,Bera,2019-01-01,4566,3636
+Pahang,Bera,2022-01-01,4567,3866
+Pahang,Bera,2024-01-01,4997,4269
+Pahang,Cameron Highlands,2019-01-01,6576,5729
+Pahang,Cameron Highlands,2022-01-01,6265,5221
+Pahang,Cameron Highlands,2024-01-01,6895,5655
+Pahang,Jerantut,2019-01-01,4452,3781
+Pahang,Jerantut,2022-01-01,4537,3781
+Pahang,Jerantut,2024-01-01,5220,4231
+Pahang,Kuantan,2019-01-01,7071,5654
+Pahang,Kuantan,2022-01-01,6938,5926
+Pahang,Kuantan,2024-01-01,7008,5520
+Pahang,Lipis,2019-01-01,4504,3646
+Pahang,Lipis,2022-01-01,4959,4115
+Pahang,Lipis,2024-01-01,5276,4611
+Pahang,Maran,2019-01-01,4678,3671
+Pahang,Maran,2022-01-01,5036,4319
+Pahang,Maran,2024-01-01,5088,4470
+Pahang,Pekan,2019-01-01,5026,4092
+Pahang,Pekan,2022-01-01,4780,4053
+Pahang,Pekan,2024-01-01,5098,4344
+Pahang,Raub,2019-01-01,5005,3805
+Pahang,Raub,2022-01-01,5445,4375
+Pahang,Raub,2024-01-01,5940,4427
+Pahang,Rompin,2019-01-01,4641,3579
+Pahang,Rompin,2022-01-01,5103,4148
+Pahang,Rompin,2024-01-01,5429,4760
+Pahang,Temerloh,2019-01-01,5205,4173
+Pahang,Temerloh,2022-01-01,5180,4283
+Pahang,Temerloh,2024-01-01,5521,4595

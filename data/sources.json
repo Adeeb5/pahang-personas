@@ -1,0 +1,125 @@
+{
+  "dataset": "pahang-personas",
+  "version": "0.1.0",
+  "retrieved": "2026-12-23",
+  "license": "CC-BY-SA-4.0 for the combined dataset; upstream DOSM/data.gov.my components are CC BY 4.0; code is MIT.",
+  "sources": [
+    {
+      "id": "dosm-population-district-2025",
+      "title": "Population by district, sex, age and ethnicity (DOSM)",
+      "publisher": "Department of Statistics Malaysia (DOSM) / OpenDOSM",
+      "license": "CC BY 4.0",
+      "used_for": "Adult district x sex x age-band x ethnicity cell allocation (date 2025-01-01)",
+      "url": "https://storage.dosm.gov.my/population/population_district.csv",
+      "pahang_rows": 30723,
+      "total_rows": null,
+      "source_sha256": null,
+      "subset_file": "raw/dosm/population_district.csv",
+      "subset_sha256": "eb5f42a40279dc3c55fcc15ac056ed89194ed100fc091a7a1b53969c9740735f"
+    },
+    {
+      "id": "dosm-lfs-district-2025",
+      "title": "Labour force statistics by district (DOSM)",
+      "publisher": "Department of Statistics Malaysia (DOSM) / OpenDOSM",
+      "license": "CC BY 4.0",
+      "used_for": "District labour-force participation and unemployment rate calibration",
+      "url": "https://storage.dosm.gov.my/labour/lfs_district.csv",
+      "pahang_rows": 77,
+      "total_rows": null,
+      "source_sha256": null,
+      "subset_file": "raw/dosm/lfs_district.csv",
+      "subset_sha256": "d3fbb2b44a1eeb3b22b4a43e80926730fcf6a49f2616395b176fac3759d1cbc9"
+    },
+    {
+      "id": "dosm-lfs-state-sex-2025",
+      "title": "Labour force statistics by state and sex (DOSM)",
+      "publisher": "Department of Statistics Malaysia (DOSM) / OpenDOSM",
+      "license": "CC BY 4.0",
+      "used_for": "Sex factor applied to district labour-force participation rate",
+      "url": "https://storage.dosm.gov.my/labour/lfs_state_sex.csv",
+      "pahang_rows": 126,
+      "total_rows": null,
+      "source_sha256": null,
+      "subset_file": "raw/dosm/lfs_state_sex.csv",
+      "subset_sha256": "995945b258b1f3f3c63e9c7320d911cf4129ac3c204f03724e1e8a937a7e19b8"
+    },
+    {
+      "id": "dosm-hh-income-district-2025",
+      "title": "Household income by district (DOSM HIES)",
+      "publisher": "Department of Statistics Malaysia (DOSM) / OpenDOSM",
+      "license": "CC BY 4.0",
+      "used_for": "Relative district income used in education-level heuristic",
+      "url": "https://storage.dosm.gov.my/hies/hh_income_district.csv",
+      "pahang_rows": 33,
+      "total_rows": null,
+      "source_sha256": null,
+      "subset_file": "raw/dosm/hh_income_district.csv",
+      "subset_sha256": "b54196687332fda5d49296cc0cb91fdfd44aabbdae1626c1fbf3186aa73aa42c"
+    },
+    {
+      "id": "dosm-gdp-district-real-supply-2025",
+      "title": "GDP by district by supply sector, real (DOSM)",
+      "publisher": "Department of Statistics Malaysia (DOSM) / OpenDOSM",
+      "license": "CC BY 4.0",
+      "used_for": "Sector shares used to shift occupation-category weights by district",
+      "url": "https://storage.dosm.gov.my/gdp/gdp_district_real_supply.csv",
+      "pahang_rows": 726,
+      "total_rows": null,
+      "source_sha256": null,
+      "subset_file": "raw/dosm/gdp_district_real_supply.csv",
+      "subset_sha256": "ba7db3681d5acb2355710b78bc6bb75b30aedaaf5dc19df9323bf756dbd2afe8"
+    },
+    {
+      "id": "data-gov-my-postcodes",
+      "title": "Postcode dictionary (data.gov.my)",
+      "publisher": "Pos Malaysia / data.gov.my",
+      "license": "CC BY 4.0",
+      "used_for": "Pahang city/postcode locality list",
+      "url": "https://storage.data.gov.my/dictionaries/postcodes.csv",
+      "pahang_rows": 211,
+      "total_rows": null,
+      "source_sha256": null,
+      "subset_file": "raw/dosm/postcodes.csv",
+      "subset_sha256": "73e684b9cb4408a583b293579f4535d49be02bb3fc5b2c33a9288ef1a1ebc8dc"
+    },
+    {
+      "id": "enwiki-pahang-malay",
+      "title": "Pahang Malay (English Wikipedia)",
+      "publisher": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Pahang_Malay",
+      "revision_id": 1391393208,
+      "revision_timestamp": "2026-12-14T01:38:58Z",
+      "license": "CC-BY-SA-4.0",
+      "used_for": "Source-linked Pahang Malay Rumi terms via pahang-dialect v0.2.0"
+    },
+    {
+      "id": "mswiki-bahasa-melayu-pahang",
+      "title": "Bahasa Melayu Pahang (Wikipedia Bahasa Melayu)",
+      "publisher": "Yayasan Wikimedia",
+      "url": "https://ms.wikipedia.org/wiki/Bahasa_Melayu_Pahang",
+      "revision_id": 6818820,
+      "revision_timestamp": "2026-04-06T17:28:05Z",
+      "license": "CC-BY-SA-4.0",
+      "used_for": "Source-linked Pahang Malay Rumi terms via pahang-dialect v0.2.0"
+    },
+    {
+      "id": "pahang-dialect-v0.2.0",
+      "title": "pahang-dialect: open, source-linked Pahang Malay seed dataset",
+      "publisher": "Adeeb5 (GitHub)",
+      "url": "https://github.com/Adeeb5/pahang-dialect/releases/tag/v0.2.0",
+      "license": "CC-BY-SA-4.0",
+      "used_for": "Vendored Rumi term subset, 157-entry upstream dataset, pinned at release v0.2.0 (commit b4f6a1a)",
+      "file": "raw/pahang-dialect/pahang_seed.jsonl",
+      "sha256": "8173b54f82fe9f955c67c668bdf87c15634b6508b45c37b42e91cc12526f188f"
+    },
+    {
+      "id": "jatma-2023-rompin-pronouns",
+      "title": "Variasi kata ganti nama diri dalam dialek Melayu, Rompin, Pahang: analisis geolinguistik",
+      "publisher": "Universiti Kebangsaan Malaysia (JATMA)",
+      "url": "https://journalarticle.ukm.my/21662/",
+      "doi": "10.17576/jatma-2023-1101-04",
+      "license": "CC-BY-4.0",
+      "used_for": "Pronoun source in upstream pahang-dialect v0.2.0; Rumi subset here is drawn from enwiki/mswiki."
+    }
+  ]
+}

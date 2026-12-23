@@ -1,0 +1,220 @@
+{
+  "population_district.csv": {
+    "url": "https://storage.dosm.gov.my/population/population_district.csv",
+    "source_total_rows_estimate": 451668,
+    "pahang_rows": 30723,
+    "columns": [
+      "state",
+      "district",
+      "date",
+      "sex",
+      "age",
+      "ethnicity",
+      "population"
+    ],
+    "source_sha256_text": "2c7caf2fc4bda1f58f12db6cc2d6d5f39148fbeaaa0516017eb59fb8e23784e0",
+    "pahang_subset_sha256": "eb5f42a40279dc3c55fcc15ac056ed89194ed100fc091a7a1b53969c9740735f",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "population_state.csv": {
+    "url": "https://storage.dosm.gov.my/population/population_state.csv",
+    "source_total_rows_estimate": 270063,
+    "pahang_rows": 17814,
+    "columns": [
+      "state",
+      "date",
+      "sex",
+      "age",
+      "ethnicity",
+      "population"
+    ],
+    "source_sha256_text": "a3ac1a8831a4e66dbc0bc0d018b699b3810eaead3775fbee4c95e9eb2cc44945",
+    "pahang_subset_sha256": "a6f5897d77a7ab96337de61051309b83344724ceee0dc11153c844ee323a5b59",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "lfs_district.csv": {
+    "url": "https://storage.dosm.gov.my/labour/lfs_district.csv",
+    "source_total_rows_estimate": 1116,
+    "pahang_rows": 77,
+    "columns": [
+      "state",
+      "district",
+      "date",
+      "lf",
+      "lf_employed",
+      "lf_unemployed",
+      "lf_outside",
+      "p_rate",
+      "u_rate",
+      "ep_ratio"
+    ],
+    "source_sha256_text": "a29fb0bc348f28d888eb286d7ac2f143ed9615ce1f0efc3779b5e1e8c67f216d",
+    "pahang_subset_sha256": "d3fbb2b44a1eeb3b22b4a43e80926730fcf6a49f2616395b176fac3759d1cbc9",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "lfs_state_sex.csv": {
+    "url": "https://storage.dosm.gov.my/labour/lfs_state_sex.csv",
+    "source_total_rows_estimate": 1908,
+    "pahang_rows": 126,
+    "columns": [
+      "state",
+      "sex",
+      "date",
+      "lf",
+      "lf_employed",
+      "lf_unemployed",
+      "lf_outside",
+      "p_rate",
+      "u_rate",
+      "ep_ratio"
+    ],
+    "source_sha256_text": "9c83959fa3e087569f3fb297ee023ce579016f3d44fe6b11f4a050cb8a393aae",
+    "pahang_subset_sha256": "995945b258b1f3f3c63e9c7320d911cf4129ac3c204f03724e1e8a937a7e19b8",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "hh_income_district.csv": {
+    "url": "https://storage.dosm.gov.my/hies/hh_income_district.csv",
+    "source_total_rows_estimate": 480,
+    "pahang_rows": 33,
+    "columns": [
+      "state",
+      "district",
+      "date",
+      "income_mean",
+      "income_median"
+    ],
+    "source_sha256_text": "538054fb769e020f0ee2ba46a4166ba55d2eff1cb45e0d4545a96dff483e9f20",
+    "pahang_subset_sha256": "b54196687332fda5d49296cc0cb91fdfd44aabbdae1626c1fbf3186aa73aa42c",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "hh_poverty_district.csv": {
+    "url": "https://storage.dosm.gov.my/hies/hh_poverty_district.csv",
+    "source_total_rows_estimate": 480,
+    "pahang_rows": 33,
+    "columns": [
+      "state",
+      "district",
+      "date",
+      "poverty_absolute",
+      "poverty_relative"
+    ],
+    "source_sha256_text": "bd7f2ed0d5da8a20c8cadefe6e2bd59f2e7fb25a0b3743aabb7e3937e9c3ffe5",
+    "pahang_subset_sha256": "c3823808ac35858e170fd0465258aede0c4a82d93df22ab1c635e6cfc9e39efd",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "hh_access_amenities.csv": {
+    "url": "https://storage.dosm.gov.my/hies/hh_access_amenities.csv",
+    "source_total_rows_estimate": 694,
+    "pahang_rows": 48,
+    "columns": [
+      "date",
+      "state",
+      "district",
+      "piped_water",
+      "sanitation",
+      "electricity"
+    ],
+    "source_sha256_text": "0735ab580e056cf317e756d2ff4d013f6342e2ab849613b678855d3037992a70",
+    "pahang_subset_sha256": "8f61f967a6d6f313f32856d2f4652b52c6aebaecced63ce6c202e229e30faf60",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "hh_access_internet.csv": {
+    "url": "https://storage.dosm.gov.my/icths/hh_access_internet.csv",
+    "source_total_rows_estimate": 343,
+    "pahang_rows": 21,
+    "columns": [
+      "date",
+      "state",
+      "strata",
+      "proportion"
+    ],
+    "source_sha256_text": "9e5cd67231155c27489876be6d2745a45458197110e03cdb014fe0a2beb95420",
+    "pahang_subset_sha256": "6b6564ffd00eea42a3b1bad51624fa1a5c84b538cd6d5815ed56ff9245eea857",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "icths_internet_sex.csv": {
+    "url": "https://storage.dosm.gov.my/icths/icths_internet_sex.csv",
+    "source_total_rows_estimate": 216,
+    "pahang_rows": 12,
+    "columns": [
+      "date",
+      "state",
+      "sex",
+      "proportion"
+    ],
+    "source_sha256_text": "d004ac99cb34ebdf23904e0b52c3826f55c38882a9163c4c6a741b691aea86a0",
+    "pahang_subset_sha256": "9159cdf759a9460bfe91602d5b94cac6e39e7b29ba820ded6aee1ea070f34006",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "gdp_district_real_supply.csv": {
+    "url": "https://storage.dosm.gov.my/gdp/gdp_district_real_supply.csv",
+    "source_total_rows_estimate": 10626,
+    "pahang_rows": 726,
+    "columns": [
+      "series",
+      "state",
+      "district",
+      "date",
+      "sector",
+      "value"
+    ],
+    "source_sha256_text": "163b8700fe179fc9cccdbd7e6c2fe5db5763218cf00f67a43e4c69c623f125bd",
+    "pahang_subset_sha256": "ba7db3681d5acb2355710b78bc6bb75b30aedaaf5dc19df9323bf756dbd2afe8",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "completion_school_district.csv": {
+    "url": "https://storage.data.gov.my/education/completion_school_district.csv",
+    "source_total_rows_estimate": 2355,
+    "pahang_rows": 180,
+    "columns": [
+      "state",
+      "district",
+      "stage",
+      "date",
+      "completion"
+    ],
+    "source_sha256_text": "345b109a42b34fcc449963fa5a75a201cca7eae9c93fe4bd9dc08576ff2d7218",
+    "pahang_subset_sha256": "f5a44eb6fc62686290e5981cce494b33ba29b6b58558608fcac2eab3eaf90d45",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM (or MOE for completion_school_district via data.gov.my)"
+  },
+  "employment_sector.csv": {
+    "url": "https://storage.dosm.gov.my/labour/employment_sector.csv",
+    "source_total_rows_estimate": 225,
+    "pahang_rows": 0,
+    "columns": [
+      "date",
+      "sector",
+      "sex",
+      "proportion"
+    ],
+    "source_sha256_text": "40967b67279b2e6197546ad0fcaa10b54aaf11e837302cde47e5f8a3f0af6b1b",
+    "pahang_subset_sha256": "218a182596b29cc9d3eb16ce4f1d72e2cc07ad194563ada6a9842e16da893d18",
+    "license": "CC BY 4.0",
+    "publisher": "DOSM / OpenDOSM"
+  },
+  "postcodes.csv": {
+    "url": "https://storage.data.gov.my/dictionaries/postcodes.csv",
+    "source_total_rows_estimate": 2932,
+    "pahang_rows": 211,
+    "columns": [
+      "state",
+      "city",
+      "postcode"
+    ],
+    "source_sha256_text": "00301a94cc5e3b8aff998bffaadc55d9b5ab8f8f9db73583b88224bcd7cb1f7f",
+    "pahang_subset_sha256": "73e684b9cb4408a583b293579f4535d49be02bb3fc5b2c33a9288ef1a1ebc8dc",
+    "license": "CC BY 4.0",
+    "publisher": "Pos Malaysia / data.gov.my"
+  }
+}

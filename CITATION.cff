@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this dataset or its code, please cite it using these metadata."
+type: dataset
+title: "Pahang Personas: Dialect-Aware Synthetic Personas for Pahang, Malaysia"
+version: 0.1.0
+date-released: 2026-12-23
+license: CC-BY-SA-4.0
+url: "https://github.com/Adeeb5/pahang-personas"
+repository-code: "https://github.com/Adeeb5/pahang-personas"
+keywords:
+  - pahang
+  - malaysia
+  - synthetic-data
+  - personas
+  - dialect
+  - malay
+  - dosm
+authors:
+  - name: "Adeeb"
+    alias: "Adeeb5"
+references:
+  - type: dataset
+    title: "pahang-dialect: an open, source-linked Pahang Malay seed dataset"
+    version: 0.2.0
+    license: CC-BY-SA-4.0
+    url: "https://github.com/Adeeb5/pahang-dialect/releases/tag/v0.2.0"
+  - type: dataset
+    title: "Population by district, sex, age and ethnicity (DOSM)"
+    institution:
+      name: "Department of Statistics Malaysia"
+    url: "https://open.dosm.gov.my/"

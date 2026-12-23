@@ -1,0 +1,81 @@
+{
+  "dataset_version": "0.1.0",
+  "reference_year": 2025,
+  "population_basis": "DOSM population_district.csv date 2025-01-01; all six ethnicity categories; both sexes; 14 adult age bands (20-24 through 85+).",
+  "allocation_method": "Largest-remainder allocation of n personas across population cells. Cell proportions are preserved up to rounding.",
+  "age_sampling": "Uniform within each five-year age band. The 85+ band is sampled uniformly from 85 to 95. Ages 20-24 are admitted as adults.",
+  "town_weights": {
+    "status": "heuristic, not official",
+    "description": "Weights in DISTRICT_CITIES are hand-set assumptions to distribute personas across Pahang localities recognized in the postcode dictionary.",
+    "weights": {
+      "Bentong": {
+        "Bentong": 0.6,
+        "Karak": 0.2,
+        "Genting Highlands": 0.15,
+        "Lurah Bilut": 0.05
+      },
+      "Bera": {
+        "Bandar Tun Razak": 0.5,
+        "Triang": 0.35,
+        "Kemayan": 0.15
+      },
+      "Cameron Highlands": {
+        "Cameron Highlands": 0.7,
+        "Brinchang": 0.3
+      },
+      "Jerantut": {
+        "Jerantut": 1.0
+      },
+      "Kuantan": {
+        "Kuantan": 0.85,
+        "Gambang": 0.08,
+        "Sungai Lembing": 0.04,
+        "Panching": 0.03
+      },
+      "Lipis": {
+        "Kuala Lipis": 0.8,
+        "Benta": 0.2
+      },
+      "Maran": {
+        "Maran": 0.45,
+        "Bandar Pusat Jengka": 0.4,
+        "Chenor": 0.15
+      },
+      "Pekan": {
+        "Pekan": 1.0
+      },
+      "Raub": {
+        "Raub": 0.7,
+        "Sungai Ruan": 0.2,
+        "Bukit Fraser": 0.1
+      },
+      "Rompin": {
+        "Kuala Rompin": 0.55,
+        "Muadzam Shah": 0.45
+      },
+      "Temerloh": {
+        "Temerloh": 0.5,
+        "Mentakab": 0.3,
+        "Kuala Krau": 0.12,
+        "Lanchang": 0.08
+      }
+    }
+  },
+  "postcode_rule": "A postcode is drawn from the postcode dictionary for the selected city. It identifies a locality, not a household address.",
+  "heuristics_not_official": [
+    "Education level distributions by broad age group and district-income/city adjustments.",
+    "Marital status distributions by age band and sex.",
+    "Occupation-category weights by education, sex and district sector shares.",
+    "Labour-force calibration: sex factor from state LFS rates applied to district LFS rates; ages 65+ reduced to an assumed 10% labour-force participation.",
+    "Dialect usage priors by ethnicity code and broad age group. Ethnicity is a weak prior only; the dataset does not equate ethnicity with dialect ability.",
+    "Dialect domains and number of showcased terms drawn by dialect_usage_level.",
+    "Sports, arts, travel, culinary, skills and goal narratives are template pools."
+  ],
+  "limits": [
+    "All rows are synthetic and template-generated; no row describes a real person.",
+    "Narratives are not LLM-generated and are not native-speaker validated.",
+    "The dataset does not represent religion, household income, disability, migration history or household composition.",
+    "Dialect terms are showcased examples, not a claim that a persona uses every term in every context.",
+    "The combined dataset is CC-BY-SA-4.0 because it embeds CC-BY-SA-4.0 Pahang Malay term extracts; DOSM components remain CC BY 4.0. Code is MIT."
+  ]
+}

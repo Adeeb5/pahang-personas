@@ -1,0 +1,49 @@
+date,state,district,piped_water,sanitation,electricity
+2016-01-01,Pahang,All Districts,97.8,99.75,100.0
+2019-01-01,Pahang,All Districts,97.9,99.98,100.0
+2022-01-01,Pahang,All Districts,98.3,99.4,99.51
+2024-01-01,Pahang,All Districts,98.8,99.9,100.0
+2016-01-01,Pahang,Bentong,94.9,100.0,100.0
+2019-01-01,Pahang,Bentong,99.5,100.0,100.0
+2022-01-01,Pahang,Bentong,98.9,100.0,100.0
+2024-01-01,Pahang,Bentong,91.83,100.0,100.0
+2016-01-01,Pahang,Bera,94.9,96.0,100.0
+2019-01-01,Pahang,Bera,99.4,100.0,100.0
+2022-01-01,Pahang,Bera,98.7,100.0,100.0
+2024-01-01,Pahang,Bera,100.0,99.4,100.0
+2016-01-01,Pahang,Cameron Highlands,93.6,100.0,100.0
+2019-01-01,Pahang,Cameron Highlands,96.1,100.0,100.0
+2022-01-01,Pahang,Cameron Highlands,94.5,100.0,100.0
+2024-01-01,Pahang,Cameron Highlands,90.82,100.0,100.0
+2016-01-01,Pahang,Jerantut,99.2,100.0,100.0
+2019-01-01,Pahang,Jerantut,100.0,100.0,100.0
+2022-01-01,Pahang,Jerantut,97.4,100.0,100.0
+2024-01-01,Pahang,Jerantut,100.0,100.0,100.0
+2016-01-01,Pahang,Kuantan,98.8,100.0,100.0
+2019-01-01,Pahang,Kuantan,99.2,100.0,100.0
+2022-01-01,Pahang,Kuantan,99.9,100.0,100.0
+2024-01-01,Pahang,Kuantan,100.0,100.0,100.0
+2016-01-01,Pahang,Lipis,99.2,100.0,100.0
+2019-01-01,Pahang,Lipis,98.0,100.0,100.0
+2022-01-01,Pahang,Lipis,84.3,91.1,93.5
+2024-01-01,Pahang,Lipis,91.35,98.9,100.0
+2016-01-01,Pahang,Maran,96.3,100.0,100.0
+2019-01-01,Pahang,Maran,97.3,99.7,100.0
+2022-01-01,Pahang,Maran,100.0,100.0,100.0
+2024-01-01,Pahang,Maran,100.0,100.0,100.0
+2016-01-01,Pahang,Pekan,96.7,99.6,100.0
+2019-01-01,Pahang,Pekan,92.5,100.0,100.0
+2022-01-01,Pahang,Pekan,96.7,100.0,100.0
+2024-01-01,Pahang,Pekan,99.51,100.0,100.0
+2016-01-01,Pahang,Raub,100.0,100.0,100.0
+2019-01-01,Pahang,Raub,90.0,100.0,100.0
+2022-01-01,Pahang,Raub,100.0,100.0,100.0
+2024-01-01,Pahang,Raub,100.0,100.0,100.0
+2016-01-01,Pahang,Rompin,95.3,99.6,100.0
+2019-01-01,Pahang,Rompin,96.3,100.0,100.0
+2022-01-01,Pahang,Rompin,97.0,98.3,97.8
+2024-01-01,Pahang,Rompin,100.0,100.0,100.0
+2016-01-01,Pahang,Temerloh,99.6,100.0,100.0
+2019-01-01,Pahang,Temerloh,100.0,100.0,100.0
+2022-01-01,Pahang,Temerloh,100.0,100.0,100.0
+2024-01-01,Pahang,Temerloh,99.64,100.0,100.0

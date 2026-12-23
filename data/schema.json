@@ -1,0 +1,314 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pahang Dialect-Aware Synthetic Personas v0.1.0",
+  "description": "Synthetic, template-generated Pahang personas grounded in DOSM 2025 aggregates and source-linked Pahang Malay terms. Not real people; not native-speaker validated.",
+  "type": "object",
+  "required": [
+    "uuid",
+    "professional_persona",
+    "sports_persona",
+    "arts_persona",
+    "travel_persona",
+    "culinary_persona",
+    "persona",
+    "cultural_background",
+    "skills_and_expertise",
+    "skills_and_expertise_list",
+    "hobbies_and_interests",
+    "hobbies_and_interests_list",
+    "career_goals_and_ambitions",
+    "sex",
+    "age",
+    "marital_status",
+    "education_level",
+    "occupation",
+    "labour_status",
+    "region",
+    "state",
+    "district",
+    "city",
+    "postcode",
+    "country",
+    "ethnicity_code",
+    "citizenship_status",
+    "dialect_usage_level",
+    "dialect_domains",
+    "dialect_profile",
+    "pahang_dialect_terms",
+    "dialect_terms_source",
+    "synthetic",
+    "generation_method",
+    "dosm_reference_year"
+  ],
+  "additionalProperties": false,
+  "fields": [
+    {
+      "name": "uuid",
+      "type": "string",
+      "description": "Deterministic UUIDv5 derived from seed and row index. No real person identifier.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "professional_persona",
+      "type": "string",
+      "description": "Template description of work role, or labour-force status when not employed.",
+      "grounding": "synthetic (occupation category grounded in DOSM LFS)"
+    },
+    {
+      "name": "sports_persona",
+      "type": "string",
+      "description": "Template description of physical activity and frequency.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "arts_persona",
+      "type": "string",
+      "description": "Template description of arts, media or cultural interests.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "travel_persona",
+      "type": "string",
+      "description": "Template description of local travel preferences.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "culinary_persona",
+      "type": "string",
+      "description": "Template description of food and cooking interests.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "persona",
+      "type": "string",
+      "description": "Short summary persona combining age, marital status, locality, work status and dialect usage.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "cultural_background",
+      "type": "string",
+      "description": "Template description of community background and local norms. Ethnicity is an aggregate category, not a claim about language ability.",
+      "grounding": "synthetic (ethnicity categories grounded in DOSM population cells)"
+    },
+    {
+      "name": "skills_and_expertise",
+      "type": "string",
+      "description": "Narrative list of work and general skills.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "skills_and_expertise_list",
+      "type": "string",
+      "description": "JSON array of skill strings.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "hobbies_and_interests",
+      "type": "string",
+      "description": "Narrative description of hobbies and interests.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "hobbies_and_interests_list",
+      "type": "string",
+      "description": "JSON array of short interest labels.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "career_goals_and_ambitions",
+      "type": "string",
+      "description": "Template career, family or retirement goals.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "sex",
+      "type": "string",
+      "description": "Lelaki or Perempuan. Cell-controlled by DOSM district x sex counts.",
+      "grounding": "DOSM population_district.csv"
+    },
+    {
+      "name": "age",
+      "type": "integer",
+      "description": "Integer age 20-95. Sampled within adult age bands; 85+ sampled as 85-95.",
+      "grounding": "DOSM population_district.csv age-band cell"
+    },
+    {
+      "name": "marital_status",
+      "type": "string",
+      "description": "Belum pernah berkahwin, Berkahwin, Bercerai, or Balu/Duda.",
+      "grounding": "synthetic heuristic by age band and sex"
+    },
+    {
+      "name": "education_level",
+      "type": "string",
+      "description": "Highest education level, using eight categories aligned with DOSM census educational attainment categories.",
+      "grounding": "synthetic heuristic; categories aligned with DOSM education reporting"
+    },
+    {
+      "name": "occupation",
+      "type": "string",
+      "description": "Ten non-military MASCO major groups plus Angkatan Tentera, or a non-working placeholder.",
+      "grounding": "synthetic heuristic; occupation groups aligned with DOSM/MASCO major groups"
+    },
+    {
+      "name": "labour_status",
+      "type": "string",
+      "description": "Bekerja, Penganggur or Luar Tenaga Buruh.",
+      "grounding": "synthetic heuristic calibrated to district LFS labour-force and unemployment rates"
+    },
+    {
+      "name": "region",
+      "type": "string",
+      "description": "Wilayah Pantai Timur.",
+      "grounding": "DOSM state classification"
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Pahang.",
+      "grounding": "DOSM state classification"
+    },
+    {
+      "name": "district",
+      "type": "string",
+      "description": "One of 11 Pahang administrative districts.",
+      "grounding": "DOSM district classification"
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Pahang locality name from data.gov.my postcode dictionary.",
+      "grounding": "data.gov.my postcodes.csv"
+    },
+    {
+      "name": "postcode",
+      "type": "string",
+      "description": "Five-digit Pos Malaysia postcode belonging to the city. It identifies a locality, not a home address.",
+      "grounding": "data.gov.my postcodes.csv"
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": "Malaysia.",
+      "grounding": "static"
+    },
+    {
+      "name": "ethnicity_code",
+      "type": "string",
+      "description": "Aggregate ethnicity code matching DOSM population cells: bumi_malay, bumi_other, chinese, indian, other_citizen, other_noncitizen.",
+      "grounding": "DOSM population_district.csv"
+    },
+    {
+      "name": "citizenship_status",
+      "type": "string",
+      "description": "Warganegara or Bukan warganegara; derived from ethnicity_code.",
+      "grounding": "DOSM population_district.csv"
+    },
+    {
+      "name": "dialect_usage_level",
+      "type": "string",
+      "description": "Synthetic prior level: utama, kerap, sederhana, terhad, tiada. Not a measured proficiency score.",
+      "grounding": "synthetic heuristic; Pahang Malay context from enwiki/mswiki and pahang-dialect"
+    },
+    {
+      "name": "dialect_domains",
+      "type": "string",
+      "description": "JSON array of domains where Pahang Malay may be used in the persona profile.",
+      "grounding": "synthetic"
+    },
+    {
+      "name": "dialect_profile",
+      "type": "string",
+      "description": "Template description of dialect use and code-switching.",
+      "grounding": "synthetic; Pahang Malay context from enwiki/mswiki"
+    },
+    {
+      "name": "pahang_dialect_terms",
+      "type": "string",
+      "description": "JSON array of 0-4 source-linked Pahang Malay term objects from pahang-dialect v0.2.0. Count depends on dialect_usage_level.",
+      "grounding": "pahang-dialect v0.2.0 (enwiki/mswiki sources)"
+    },
+    {
+      "name": "dialect_terms_source",
+      "type": "string",
+      "description": "Dataset version pin for dialect extracts: pahang-dialect@v0.2.0.",
+      "grounding": "pahang-dialect v0.2.0"
+    },
+    {
+      "name": "synthetic",
+      "type": "boolean",
+      "description": "Always true: every row is synthetic and template-generated.",
+      "grounding": "dataset invariant"
+    },
+    {
+      "name": "generation_method",
+      "type": "string",
+      "description": "Always rule-based-template-v1: deterministic Python stdlib templates, not an LLM.",
+      "grounding": "dataset invariant"
+    },
+    {
+      "name": "dosm_reference_year",
+      "type": "integer",
+      "description": "Always 2025 for population cell allocation.",
+      "grounding": "DOSM population_district.csv"
+    }
+  ],
+  "enums": {
+    "sex": [
+      "Lelaki",
+      "Perempuan"
+    ],
+    "marital_status": [
+      "Belum pernah berkahwin",
+      "Berkahwin",
+      "Bercerai",
+      "Balu/Duda"
+    ],
+    "education_level": [
+      "Tiada Pendidikan Formal",
+      "Sekolah Rendah",
+      "Menengah Rendah",
+      "Menengah Atas",
+      "Pra Universiti",
+      "Program Sijil Kemahiran Khusus dan Teknikal",
+      "Tertiari (Sijil/Diploma)",
+      "Tertiari (Ijazah/Diploma Lanjutan dan Ke Atas)"
+    ],
+    "labour_status": [
+      "Bekerja",
+      "Penganggur",
+      "Luar Tenaga Buruh"
+    ],
+    "region": [
+      "Wilayah Pantai Timur"
+    ],
+    "state": [
+      "Pahang"
+    ],
+    "country": [
+      "Malaysia"
+    ],
+    "ethnicity_code": [
+      "bumi_malay",
+      "bumi_other",
+      "chinese",
+      "indian",
+      "other_citizen",
+      "other_noncitizen"
+    ],
+    "citizenship_status": [
+      "Warganegara",
+      "Bukan warganegara"
+    ],
+    "dialect_usage_level": [
+      "utama",
+      "kerap",
+      "sederhana",
+      "terhad",
+      "tiada"
+    ],
+    "generation_method": [
+      "rule-based-template-v1"
+    ]
+  }
+}
