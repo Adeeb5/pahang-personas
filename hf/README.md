@@ -23,32 +23,34 @@ configs:
 
 # Pahang Personas
 
-**Dialect-aware synthetic personas for Pahang, Malaysia.** A small, reproducible dataset grounded in official DOSM statistics and source-linked Pahang Malay terms.
+**Persona sintetik yang sedar dialek untuk Pahang, Malaysia.** Himpunan data kecil dan boleh dijana semula (*reproducible*) yang berlandaskan statistik rasmi DOSM dan istilah Melayu Pahang yang ada sumber.
 
-- **3,000** synthetic persona rows
-- **35 columns** — six persona narratives plus demographics, geography, skills, goals and a Pahang dialect profile
-- **11 Pahang districts**, adult age bands (20–24 through 85+), six DOSM ethnicity categories
-- **0–4 source-linked Pahang Malay terms** per row from [`pahang-dialect` v0.2.0](https://github.com/Adeeb5/pahang-dialect/releases/tag/v0.2.0)
-- Every row has `synthetic: true` and `generation_method: "rule-based-template-v1"`
+Halaman ni kami sediakan untuk anak-anak Pahang, penyelidik, pembina model bahasa dan sesiapa yang nak kenal **Loghat Pahang** melalui data terbuka. Kalau aok nak bina sistem yang faham konteks tempatan, dataset ni boleh jadi titik mula — dengan syarat baca had dan peringatan di bawah.
 
-> **Important:** this dataset is **synthetic and template-generated**. It does not describe real people, is **not native-speaker validated**, and is **not** an LLM-generated corpus. Read [Limitations](#limitations) before using it.
+- **3,000** baris persona sintetik
+- **35 lajur** — enam naratif persona, demografi, geografi, kemahiran, matlamat dan profil dialek Pahang
+- **11 daerah** di Pahang, julat umur dewasa (20–24 hingga 85+), enam kategori etnik DOSM
+- **0–4 istilah Melayu Pahang** setiap baris yang ada sumber, daripada [`pahang-dialect` v0.2.0](https://github.com/Adeeb5/pahang-dialect/releases/tag/v0.2.0)
+- Setiap baris ada `synthetic: true` dan `generation_method: "rule-based-template-v1"`
 
-## Files
+> **Penting:** dataset ni **sintetik dan dijana melalui templat**. Ia bukan tentang orang sebenar, **belum disemak oleh penutur asli**, dan **bukan** korpus yang dijana oleh LLM. Baca [Had dan peringatan](#had-dan-peringatan) sebelum guna.
 
-| File | Description |
+## Fail
+
+| Fail | Keterangan |
 |---|---|
-| `pahang_personas.jsonl` | Main dataset, 3,000 rows, UTF-8 JSON Lines |
-| `pahang_personas.csv` | Same rows as CSV (list columns stored as JSON strings) |
-| `pahang_personas_sample.jsonl` | First 12 rows |
-| `schema.json` | Field definitions, enums and grounding notes |
-| `sources.json` | Source URLs, revisions, licenses and SHA-256 hashes |
-| `assumptions.json` | Every heuristic and town weight used by the generator |
-| `DATA_CARD.md` | Full data card |
-| `METHODOLOGY.md` | Generation algorithm and what is official vs. heuristic |
-| `ATTRIBUTION.md` | Upstream attribution and licensing |
-| `AI_DISCLOSURE.md` | AI assistance disclosure |
+| `pahang_personas.jsonl` | Dataset utama, 3,000 baris, JSON Lines UTF-8 |
+| `pahang_personas.csv` | Baris yang sama dalam CSV (lajur senarai disimpan sebagai rentetan JSON) |
+| `pahang_personas_sample.jsonl` | 12 baris pertama |
+| `schema.json` | Definisi medan, enum dan nota asas |
+| `sources.json` | URL sumber, semakan, lesen dan hash SHA-256 |
+| `assumptions.json` | Setiap heuristik dan pemberat bandar yang digunakan oleh penjana |
+| `DATA_CARD.md` | Kad data penuh |
+| `METHODOLOGY.md` | Algoritma penjanaan dan apa yang rasmi berbanding heuristik |
+| `ATTRIBUTION.md` | Atribusi sumber dan pelesenan |
+| `AI_DISCLOSURE.md` | Pendedahan bantuan AI |
 
-## Usage
+## Cara guna
 
 ```python
 from datasets import load_dataset
@@ -62,7 +64,7 @@ print(row["dialect_usage_level"])
 print(json.loads(row["pahang_dialect_terms"])[:2])
 ```
 
-Or with pandas:
+Atau dengan pandas:
 
 ```python
 import pandas as pd
@@ -70,61 +72,65 @@ df = pd.read_json("pahang_personas.jsonl", lines=True)
 print(df.shape)  # (3000, 35)
 ```
 
-List-valued fields such as `pahang_dialect_terms`, `dialect_domains`, `skills_and_expertise` and `hobbies_and_interests` are stored as JSON-encoded strings, so parse them with `json.loads` / `json.loads` or `pd.read_json` after loading.
+Medan senarai seperti `pahang_dialect_terms`, `dialect_domains`, `skills_and_expertise` dan `hobbies_and_interests` disimpan sebagai rentetan JSON. Jadi, parse dengan `json.loads` atau baca terus dengan `pd.read_json`.
 
-## What is in a row?
+## Apa yang ada dalam satu baris?
 
-**Persona narratives:** `professional_persona`, `sports_persona`, `arts_persona`, `travel_persona`, `culinary_persona`, `persona`, `cultural_background`, `skills_and_expertise`, `hobbies_and_interests`, `career_goals_and_ambitions`.
+**Naratif persona:** `professional_persona`, `sports_persona`, `arts_persona`, `travel_persona`, `culinary_persona`, `persona`, `cultural_background`, `skills_and_expertise`, `hobbies_and_interests`, `career_goals_and_ambitions`.
 
-**Demographics and geography:** `sex`, `age`, `marital_status`, `education_level`, `occupation`, `labour_status`, `ethnicity_code`, `citizenship_status`, `region`, `state`, `district`, `city`, `postcode`, `country`.
+**Demografi dan geografi:** `sex`, `age`, `marital_status`, `education_level`, `occupation`, `labour_status`, `ethnicity_code`, `citizenship_status`, `region`, `state`, `district`, `city`, `postcode`, `country`.
 
-**Dialect layer:** `dialect_usage_level` (`utama`, `kerap`, `sederhana`, `terhad`, `tiada`), `dialect_domains`, `dialect_profile`, `pahang_dialect_terms`, `dialect_terms_source`.
+**Lapisan dialek:** `dialect_usage_level` (`utama`, `kerap`, `sederhana`, `terhad`, `tiada`), `dialect_domains`, `dialect_profile`, `pahang_dialect_terms`, `dialect_terms_source`.
 
-**Provenance:** `uuid`, `synthetic`, `generation_method`, `dosm_reference_year`.
+**Asal-usul data:** `uuid`, `synthetic`, `generation_method`, `dosm_reference_year`.
 
-There is deliberately **no name field**. A postcode identifies a Pahang locality from the data.gov.my postcode dictionary; it is **not** a home address.
+Tiada medan nama secara sengaja. Poskod mengenal pasti lokaliti Pahang daripada kamus poskod data.gov.my; ia **bukan** alamat rumah.
 
-## How rows are generated
+## Macam mana baris dijana
 
-1. **Population cells:** adult counts by district × sex × age band × ethnicity from DOSM `population_district.csv` (2025-01-01).
-2. **Largest-remainder allocation:** 3,000 personas allocated proportionally across cells, so the official marginals are preserved up to rounding.
-3. **Locality:** city sampled using hand-set weights; postcode drawn from that city's data.gov.my list.
-4. **Heuristics:** age, marital status, education, labour status and occupation use documented distributions, calibrated with district labour-force, income and GDP indicators.
-5. **Dialect layer:** synthetic priors by ethnicity code and age group; ethnicity is a **weak prior only** and does not determine dialect ability. Usage level sets 4 / 3 / 2 / 1 / 0 showcased terms.
-6. **Narratives:** fixed Malay templates and pool selections. No LLM is called.
+1. **Sel populasi:** bilangan dewasa mengikut daerah × jantina × kumpulan umur × etnik daripada DOSM `population_district.csv` (2025-01-01).
+2. **Peruntukan largest-remainder:** 3,000 persona diagihkan secara berkadar merentas sel, jadi marginal rasmi dikekalkan setakat pembundaran.
+3. **Lokaliti:** bandar disampel menggunakan pemberat yang ditetapkan; poskod diambil daripada senarai data.gov.my untuk bandar tersebut.
+4. **Heuristik:** umur, status perkahwinan, pendidikan, status buruh dan pekerjaan menggunakan taburan yang didokumenkan, dikalibrasi dengan penunjuk tenaga kerja, pendapatan dan KDNK daerah.
+5. **Lapisan dialek:** prior sintetik mengikut kod etnik dan kumpulan umur; etnik ialah **prior lemah sahaja** dan tidak menentukan keupayaan dialek. Tahap penggunaan menetapkan 4 / 3 / 2 / 1 / 0 istilah yang dipaparkan.
+6. **Naratif:** templat Melayu tetap dan pilihan daripada pool. Tiada LLM dipanggil.
 
-Only the population-cell allocation is official. Town weights, education, marital status, occupation, labour calibration and dialect priors are documented synthetic heuristics in `assumptions.json`.
+Hanya peruntukan sel populasi yang rasmi. Pemberat bandar, pendidikan, status perkahwinan, pekerjaan, kalibrasi buruh dan prior dialek ialah heuristik sintetik yang didokumenkan dalam `assumptions.json`.
 
-## Limitations
+## Had dan peringatan
 
-- **Not real people.** Every row is synthetic.
-- **Not native-speaker validated.** Malay narratives are templates and need community review.
-- **Not LLM-generated.** Narratives are formulaic by design.
-- **Ethnicity is aggregate and weak.** Do not use for ethnic profiling or high-impact decisions.
-- **Dialect terms are examples.** Attachment is random by usage level and does not model actual speaker vocabulary.
-- **No religion, income, disability, migration or household fields.**
+- **Bukan orang sebenar.** Setiap baris adalah sintetik.
+- **Belum disemak oleh penutur asli.** Naratif Melayu ialah templat dan perlu semakan komuniti.
+- **Bukan dijana oleh LLM.** Naratif bersifat formulaik secara reka bentuk.
+- **Etnik adalah agregat dan lemah.** Jangan guna untuk profil etnik atau keputusan berimpak tinggi.
+- **Istilah dialek ialah contoh.** Lampiran adalah rawak mengikut tahap penggunaan dan tidak memodelkan perbendaharaan kata penutur sebenar.
+- **Tiada medan agama, pendapatan, ketidakupayaan, migrasi atau isi rumah.**
 
-## Licenses and attribution
+## Lesen dan atribusi
 
-- **Combined dataset:** CC-BY-SA-4.0.
-- **Code** (GitHub repository): MIT.
-- **DOSM / OpenDOSM and data.gov.my inputs:** CC BY 4.0.
-- **Pahang Malay term extracts:** CC-BY-SA-4.0, from `pahang-dialect` v0.2.0, derived from English Wikipedia "Pahang Malay" (rev `1391393208`), Malay Wikipedia "Bahasa Melayu Pahang" (rev `6818820`) and, upstream, JATMA 2023 (CC BY 4.0; its IPA entries are not included here).
+- **Dataset gabungan:** CC-BY-SA-4.0.
+- **Kod** (repositori GitHub): MIT.
+- **Input DOSM / OpenDOSM dan data.gov.my:** CC BY 4.0.
+- **Petikan istilah Melayu Pahang:** CC-BY-SA-4.0, daripada `pahang-dialect` v0.2.0, berasal daripada Wikipedia Inggeris "Pahang Malay" (rev `1391393208`), Wikipedia Melayu "Bahasa Melayu Pahang" (rev `6818820`) dan, di hulu, JATMA 2023 (CC BY 4.0; entri IPA tidak disertakan di sini).
 
-Community reference (consulted for corroboration, not redistributed because no explicit reuse license was found): [I ♥ PAHANG Facebook page](https://www.facebook.com/ILOVEPAHANG), a Pahang community fanpage for upholding "Loghat Pahang". It is logged as `facebook-ilovepahang` in `pahang-dialect`'s source review.
+Rujukan komuniti (diperiksa untuk pengesahan, tidak diedarkan semula kerana tiada lesen penggunaan semula yang jelas): [halaman Facebook I ♥ PAHANG](https://www.facebook.com/ILOVEPAHANG), fanpage komuniti Pahang untuk memartabatkan "Loghat Pahang". Ia dicatat sebagai `facebook-ilovepahang` dalam semakan sumber `pahang-dialect`.
 
-See `ATTRIBUTION.md` and `sources.json` in this repository for exact URLs, revisions and SHA-256 hashes.
+Lihat `ATTRIBUTION.md` dan `sources.json` dalam repositori ini untuk URL tepat, semakan dan hash SHA-256.
 
-## Links
+## Pautan
 
 - **GitHub:** https://github.com/Adeeb5/pahang-personas
 - **Release:** https://github.com/Adeeb5/pahang-personas/releases/tag/v0.1.0
-- **Dialect dataset:** https://github.com/Adeeb5/pahang-dialect
+- **Dataset dialek:** https://github.com/Adeeb5/pahang-dialect
 
-## Citation
+## Sitasi
 
 > Adeeb (2026). *Pahang Personas: Dialect-Aware Synthetic Personas for Pahang, Malaysia* (v0.1.0) [Data set]. https://github.com/Adeeb5/pahang-personas
 
-## AI disclosure
+## Pendedahan AI
 
-Code and documentation were written with AI assistance (Claude Code). Dataset rows are produced by deterministic templates, not an LLM.
+Kod dan dokumentasi ditulis dengan bantuan AI (Claude Code). Baris dataset dihasilkan oleh templat deterministik, bukan LLM.
+
+## English quick summary
+
+**Pahang Personas** is a synthetic, dialect-aware persona dataset for Pahang, Malaysia: 3,000 rows and 35 columns, grounded in DOSM 2025 population cells and source-linked Pahang Malay terms. The rows are template-generated, do not describe real people, and are not native-speaker validated. See `DATA_CARD.md`, `METHODOLOGY.md` and `ATTRIBUTION.md` for the full documentation.
