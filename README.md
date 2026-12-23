@@ -8,6 +8,8 @@
 - **0–4 source-linked Pahang Malay terms** per row, drawn from [`pahang-dialect` v0.2.0](https://github.com/Adeeb5/pahang-dialect/releases/tag/v0.2.0)
 - **Every row** marked `synthetic: true` and `generation_method: "rule-based-template-v1"`
 
+**Hugging Face dataset:** https://huggingface.co/datasets/AdeebMY/pahang-personas
+
 > [!IMPORTANT]
 > This dataset is **synthetic and template-generated**. It does not describe real people, is **not native-speaker validated**, and is **not** an LLM-generated corpus. Please read [Limitations](#limitations) before using it.
 

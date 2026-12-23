@@ -23,3 +23,4 @@ uses [Semantic Versioning](https://semver.org/).
   source hashes, term provenance, determinism and CLI behaviour.
 - Documentation: README, data card, methodology, attribution, AI disclosure and
   citation metadata.
+- Published to Hugging Face at `AdeebMY/pahang-personas`.
