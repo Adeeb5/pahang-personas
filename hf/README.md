@@ -111,6 +111,8 @@ Only the population-cell allocation is official. Town weights, education, marita
 - **DOSM / OpenDOSM and data.gov.my inputs:** CC BY 4.0.
 - **Pahang Malay term extracts:** CC-BY-SA-4.0, from `pahang-dialect` v0.2.0, derived from English Wikipedia "Pahang Malay" (rev `1391393208`), Malay Wikipedia "Bahasa Melayu Pahang" (rev `6818820`) and, upstream, JATMA 2023 (CC BY 4.0; its IPA entries are not included here).
 
+Community reference (consulted for corroboration, not redistributed because no explicit reuse license was found): [I ♥ PAHANG Facebook page](https://www.facebook.com/ILOVEPAHANG), a Pahang community fanpage for upholding "Loghat Pahang". It is logged as `facebook-ilovepahang` in `pahang-dialect`'s source review.
+
 See `ATTRIBUTION.md` and `sources.json` in this repository for exact URLs, revisions and SHA-256 hashes.
 
 ## Links
