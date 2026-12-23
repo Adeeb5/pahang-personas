@@ -41,6 +41,12 @@ Upstream sources for those Rumi terms:
 
 Those IPA entries are **not** included in this repository; only the Rumi subset is used. The source catalog in `data/sources.json` includes the JATMA record for completeness.
 
+## Community references (not redistributed)
+
+Community sources consulted for discovery and corroboration, but **not** copied into this dataset because no explicit reuse license was found:
+
+- [I ♥ PAHANG Facebook page](https://www.facebook.com/ILOVEPAHANG) — a Pahang community fanpage whose public description says it exists to gather Pahang people and uphold "Loghat Pahang". Checked logged-out; post content is login-gated. It is logged in `pahang-dialect`'s `research/source_review.json` as `facebook-ilovepahang`.
+
 ## License summary
 
 | Component | License |
